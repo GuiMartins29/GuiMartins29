@@ -17,7 +17,6 @@
 
 ### 🚧 In progress
 
-- **🏡 Fighting energy poverty in rural villages (Fundão, Portugal)** — team project for the *Escola da Energia Universitários* challenge (Fundação EDP). My part: the electronics and data side — sensors and energy-savings calculations.
 - **📚 Electrical engineering study notes** — structured, colour-coded study guides with solved exercises for EE courses (Notion + PDF).
 - **🤖 Personal automations** — scripts and AI agents that organise my university workflow (course materials, deadlines, an engineering dashboard in Notion) and publish a daily news digest for a community group.
 
