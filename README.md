@@ -39,4 +39,6 @@
 
 ## 📫 Contact
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Guilherme%20Martins-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilherme-martins-1961a3387/)
+
 📍 Coimbra, Portugal
