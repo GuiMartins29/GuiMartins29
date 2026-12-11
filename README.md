@@ -13,6 +13,7 @@
 | Project | What it is | Tech |
 |---|---|---|
 | [📻 Portable Digital FM Radio](https://github.com/GuiMartins29/radio-fm-arduino) | Battery-powered FM radio built from scratch: bare-metal I²C driver for the TEA5767, rotary-encoder tuning with interrupts, capacitive touch mute, Li-ion power and EMI mitigation | Arduino · C++ · I²C · LaTeX |
+| [🛒 Supermarket Management System](https://github.com/GuiMartins29/supermarket-management-c) | Console app to manage products, product types, sales and billing reports, with linked lists and binary file persistence | C · Data structures · Makefile |
 
 ---
 
